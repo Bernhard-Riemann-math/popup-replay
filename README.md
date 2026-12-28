@@ -1,4 +1,4 @@
-### 12. Popup replay
+### Popup replay
 
 **Problem:** An error or notification disappears before you can read it, and you can't get it back.
 
